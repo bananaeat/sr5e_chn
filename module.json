@@ -1,0 +1,38 @@
+{
+  "id": "sr5e_chn",
+  "title": "Shadowrun 5th Edition 汉化",
+  "version": "0.0.1",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "languages": [
+    {
+      "lang": "cn",
+      "name": "中文",
+      "path": "dist/locale/cn/config.json",
+      "flags": {}
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "shadowrun5e",
+        "type": "system",
+        "manifest": "https://github.com/SR5-FoundryVTT/SR5-FoundryVTT/releases/latest/download/system.json",
+        "compatibility": {}
+      }
+    ]
+  },
+  "description": "<p>为FVTT中的Shadowrun5e系统添加中文。</p>",
+  "url": "https://gitlab.com/pangbai8/foundry-vtt-shadowrun-cn",
+  "manifest": "https://gitlab.com/pangbai8/foundry-vtt-shadowrun-cn/raw/master/sr5e_cn/module.json",
+  "download": "https://gitlab.com/pangbai8/foundry-vtt-shadowrun-cn/raw/master/sr5e_cn.zip",
+  "authors": [
+    {
+      "name": "bananaeat",
+      "flags": {}
+    }
+  ],
+  "flags": {}
+}
